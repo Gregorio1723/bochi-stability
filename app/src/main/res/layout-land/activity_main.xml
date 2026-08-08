@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Imagen a la izquierda -->
+    <ImageView
+        android:id="@+id/entityImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/entity_calm"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/rightPanel"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Panel derecho con toda la info -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rightPanel"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/entityImage"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp">
+
+        <!-- Timer -->
+        <TextView
+            android:id="@+id/timerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="#1A1A1A"
+            android:textSize="48sp"
+            android:fontFamily="monospace"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Récord -->
+        <TextView
+            android:id="@+id/recordText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RÉCORD: 00:00"
+            android:textColor="#999999"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            app:layout_constraintTop_toBottomOf="@id/timerText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Estado -->
+        <TextView
+            android:id="@+id/stateText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CALMADA"
+            android:textColor="#44AAFF"
+            android:textSize="18sp"
+            android:letterSpacing="0.3"
+            android:fontFamily="monospace"
+            app:layout_constraintBottom_toTopOf="@id/stabilityBarBg"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Fondo barra -->
+        <View
+            android:id="@+id/stabilityBarBg"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            android:background="#EEEEEE"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Relleno barra -->
+        <View
+            android:id="@+id/stabilityBar"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            android:background="#44AAFF"
+            app:layout_constraintStart_toStartOf="@id/stabilityBarBg"
+            app:layout_constraintTop_toTopOf="@id/stabilityBarBg"/>
+
+        <!-- Label ESTABILIDAD -->
+        <TextView
+            android:id="@+id/stabilityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESTABILIDAD"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"
+            android:letterSpacing="0.2"
+            android:fontFamily="monospace"
+            app:layout_constraintStart_toStartOf="@id/stabilityBarBg"
+            app:layout_constraintBottom_toTopOf="@id/stabilityBarBg"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Número estabilidad -->
+        <TextView
+            android:id="@+id/stabilityValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="50"
+            android:textColor="#AAAAAA"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            app:layout_constraintEnd_toEndOf="@id/stabilityBarBg"
+            app:layout_constraintBottom_toTopOf="@id/stabilityBarBg"
+            android:layout_marginBottom="4dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

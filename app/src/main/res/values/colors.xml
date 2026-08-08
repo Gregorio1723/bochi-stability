@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0A0F</color>
+    <color name="calm_color">#44AAFF</color>
+    <color name="unstable_color">#FF8800</color>
+    <color name="critical_color">#FF2222</color>
+    <color name="bar_bg">#1E1E2E</color>
+</resources>
